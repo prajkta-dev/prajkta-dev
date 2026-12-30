@@ -44,3 +44,10 @@ A Django-based web application designed to manage student placement and internsh
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=prajkta-dev&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=prajkta-dev&layout=compact&theme=tokyonight)
+
+
+🌐 My Portfolio
+
+Visit my personal portfolio website:
+
+[View My Portfolio](https://prajkta-dev.github.io/prajkta-portfolio/)
